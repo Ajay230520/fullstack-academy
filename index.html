@@ -1,0 +1,3219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master Full Stack Development with interactive lessons, code examples, and modern best practices. Learn Frontend, Backend, DevOps, Security & more.">
+    <meta name="keywords" content="full stack, web development, javascript, react, nodejs, programming, learning">
+    <meta name="author" content="FullStack Academy">
+    <meta name="theme-color" content="#6366f1">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="FullStack Academy - Master Full Stack Development">
+    <meta property="og:description" content="Interactive learning platform for full stack development with 50+ lessons and 200+ code examples.">
+    <meta property="og:image" content="https://fullstack-academy.vercel.app/og-image.png">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="FullStack Academy">
+    <meta name="twitter:description" content="Interactive learning platform for full stack development">
+
+    <title>FullStack Academy - Master Full Stack Development</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+</head>
+<body>
+    <!-- Progress Indicator -->
+    <div class="progress-indicator" style="width: 0%"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="FullStack Academy Home">
+                <span class="logo-icon">🚀</span>
+                <span>FullStack Academy</span>
+            </a>
+
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-menu" role="menubar">
+                <button class="nav-btn active" data-section="home" role="menuitem">Home</button>
+                <button class="nav-btn" data-section="frontend" role="menuitem">Frontend</button>
+                <button class="nav-btn" data-section="backend" role="menuitem">Backend</button>
+                <button class="nav-btn" data-section="databases" role="menuitem">Databases</button>
+                <button class="nav-btn" data-section="apis" role="menuitem">APIs</button>
+                <button class="nav-btn" data-section="devops" role="menuitem">DevOps</button>
+                <button class="nav-btn" data-section="security" role="menuitem">Security</button>
+                <button class="nav-btn" data-section="testing" role="menuitem">Testing</button>
+            </div>
+
+            <button class="theme-toggle" aria-label="Toggle dark/light theme">🌙</button>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" role="complementary" aria-label="Learning navigation">
+            <div class="sidebar-header">
+                <h3>Learning Path</h3>
+            </div>
+            <nav class="sidebar-content" id="sidebar-content" role="navigation" aria-label="Section navigation">
+                <!-- Dynamically filled -->
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content-area" role="main">
+            <!-- Home Section -->
+            <section id="home" class="section active">
+                <div class="hero">
+                    <div class="hero-content">
+                        <h1>🚀 Master Full Stack Development</h1>
+                        <p class="subtitle">Learn Frontend, Backend, DevOps, Security & Modern Architecture</p>
+                        <div class="hero-stats">
+                            <div class="stat-card">
+                                <div class="stat-number">50+</div>
+                                <div class="stat-label">Interactive Lessons</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">200+</div>
+                                <div class="stat-label">Code Examples</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">15+</div>
+                                <div class="stat-label">Technologies</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">100%</div>
+                                <div class="stat-label">Open Source</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="learning-path">
+                    <h2>Complete Learning Path</h2>
+                    <div class="path-grid">
+                        <div class="path-card" data-section="frontend" tabindex="0" role="button" aria-label="Learn Frontend Development">
+                            <div class="card-icon">🎨</div>
+                            <h3>Frontend Fundamentals</h3>
+                            <p>HTML, CSS, JavaScript, React, Vue, Angular</p>
+                        </div>
+                        <div class="path-card" data-section="backend" tabindex="0" role="button" aria-label="Learn Backend Development">
+                            <div class="card-icon">⚙️</div>
+                            <h3>Backend Development</h3>
+                            <p>Node.js, Python, Java, Express, Django</p>
+                        </div>
+                        <div class="path-card" data-section="databases" tabindex="0" role="button" aria-label="Learn Databases">
+                            <div class="card-icon">🗄️</div>
+                            <h3>Databases</h3>
+                            <p>SQL, NoSQL, PostgreSQL, MongoDB</p>
+                        </div>
+                        <div class="path-card" data-section="apis" tabindex="0" role="button" aria-label="Learn APIs and Services">
+                            <div class="card-icon">🔗</div>
+                            <h3>APIs & Services</h3>
+                            <p>REST, GraphQL, gRPC, WebSockets</p>
+                        </div>
+                        <div class="path-card" data-section="devops" tabindex="0" role="button" aria-label="Learn DevOps and Deployment">
+                            <div class="card-icon">📦</div>
+                            <h3>DevOps & Deployment</h3>
+                            <p>Docker, Kubernetes, CI/CD, Cloud</p>
+                        </div>
+                        <div class="path-card" data-section="security" tabindex="0" role="button" aria-label="Learn Security and Authentication">
+                            <div class="card-icon">🔒</div>
+                            <h3>Security & Auth</h3>
+                            <p>JWT, OAuth2, SSL/TLS, Encryption</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Architecture Overview -->
+                <div class="architecture-section">
+                    <h2>🏗️ Modern Full Stack Architecture</h2>
+                    <svg class="architecture-diagram" viewBox="0 0 1000 600" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Browser -->
+                        <rect x="50" y="30" width="200" height="100" fill="#FF6B6B" opacity="0.2" stroke="#FF6B6B" stroke-width="2" rx="5"/>
+                        <text x="150" y="85" text-anchor="middle" font-size="16" font-weight="bold" fill="var(--text-primary)">🖥️ Browser</text>
+                        <text x="150" y="110" text-anchor="middle" font-size="12" fill="var(--text-secondary)">HTML, CSS, JS</text>
+
+                        <!-- Frontend -->
+                        <rect x="50" y="180" width="200" height="100" fill="#4ECDC4" opacity="0.2" stroke="#4ECDC4" stroke-width="2" rx="5"/>
+                        <text x="150" y="235" text-anchor="middle" font-size="16" font-weight="bold" fill="var(--text-primary)">⚛️ Frontend</text>
+                        <text x="150" y="260" text-anchor="middle" font-size="12" fill="var(--text-secondary)">React/Vue/Angular</text>
+
+                        <!-- Backend -->
+                        <rect x="380" y="180" width="200" height="100" fill="#95E1D3" opacity="0.2" stroke="#95E1D3" stroke-width="2" rx="5"/>
+                        <text x="480" y="235" text-anchor="middle" font-size="16" font-weight="bold" fill="var(--text-primary)">⚙️ Backend</text>
+                        <text x="480" y="260" text-anchor="middle" font-size="12" fill="var(--text-secondary)">Node/Python/Java</text>
+
+                        <!-- Database -->
+                        <rect x="710" y="180" width="200" height="100" fill="#F38181" opacity="0.2" stroke="#F38181" stroke-width="2" rx="5"/>
+                        <text x="810" y="235" text-anchor="middle" font-size="16" font-weight="bold" fill="var(--text-primary)">🗄️ Database</text>
+                        <text x="810" y="260" text-anchor="middle" font-size="12" fill="var(--text-secondary)">SQL/NoSQL</text>
+
+                        <!-- APIs -->
+                        <rect x="50" y="350" width="200" height="80" fill="#A8E6CF" opacity="0.2" stroke="#A8E6CF" stroke-width="2" rx="5"/>
+                        <text x="150" y="400" text-anchor="middle" font-size="14" font-weight="bold" fill="var(--text-primary)">🔗 REST API</text>
+
+                        <!-- APIs -->
+                        <rect x="380" y="350" width="200" height="80" fill="#C7CEEA" opacity="0.2" stroke="#C7CEEA" stroke-width="2" rx="5"/>
+                        <text x="480" y="400" text-anchor="middle" font-size="14" font-weight="bold" fill="var(--text-primary)">📡 GraphQL</text>
+
+                        <!-- Cache -->
+                        <rect x="710" y="350" width="200" height="80" fill="#FFD3B6" opacity="0.2" stroke="#FFD3B6" stroke-width="2" rx="5"/>
+                        <text x="810" y="400" text-anchor="middle" font-size="14" font-weight="bold" fill="var(--text-primary)">⚡ Cache</text>
+
+                        <!-- DevOps -->
+                        <rect x="50" y="500" width="850" height="80" fill="#FFAAA5" opacity="0.2" stroke="#FFAAA5" stroke-width="2" rx="5"/>
+                        <text x="475" y="540" text-anchor="middle" font-size="16" font-weight="bold" fill="var(--text-primary)">🐳 Docker | ☸️ Kubernetes | 🔄 CI/CD | ☁️ Cloud Deployment</text>
+
+                        <!-- Arrows -->
+                        <path d="M 150 130 L 150 180" stroke="var(--text-secondary)" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+                        <path d="M 250 230 L 380 230" stroke="var(--text-secondary)" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+                        <path d="M 580 230 L 710 230" stroke="var(--text-secondary)" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+
+                        <defs>
+                            <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+                                <polygon points="0 0, 10 3, 0 6" fill="var(--text-secondary)"/>
+                            </marker>
+                        </defs>
+                    </svg>
+                </div>
+            </section>
+
+            <!-- Frontend Section -->
+            <section id="frontend" class="section">
+                <div class="section-header">
+                    <h1>🎨 Frontend Development</h1>
+                    <p>Master HTML, CSS, JavaScript, and modern frameworks</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="switchTab('frontend', 'fundamentals')">Fundamentals</button>
+                    <button class="tab-btn" onclick="switchTab('frontend', 'javascript')">JavaScript</button>
+                    <button class="tab-btn" onclick="switchTab('frontend', 'frameworks')">Frameworks</button>
+                    <button class="tab-btn" onclick="switchTab('frontend', 'responsive')">Responsive Design</button>
+                    <button class="tab-btn" onclick="switchTab('frontend', 'performance')">Performance</button>
+                </div>
+
+                <!-- Fundamentals Tab -->
+                <div id="frontend-fundamentals" class="tab-content active">
+                    <div class="lesson-card">
+                        <h2>📚 HTML & CSS Fundamentals</h2>
+                        
+                        <div class="concept-box">
+                            <h3>What is HTML?</h3>
+                            <p><strong>Definition:</strong> HyperText Markup Language - Structure and semantic meaning for web content</p>
+                            <p><strong>Purpose:</strong> Defines the skeleton of web pages with elements like div, p, button, etc.</p>
+                            <p><strong>Latest Standard:</strong> HTML5 (2014) - adds semantic elements, audio, video, canvas</p>
+                            <p><strong>Old vs Modern:</strong></p>
+                            <ul>
+                                <li>❌ Old: Tables for layout, inline styles</li>
+                                <li>✅ Modern: Semantic HTML5, CSS frameworks, responsive</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>📝 HTML5 Semantic Structure</h4>
+                            <div class="code-block">
+                                <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width"&gt;
+    &lt;title&gt;Modern HTML5&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;nav&gt;Navigation&lt;/nav&gt;
+    &lt;/header&gt;
+    
+    &lt;main&gt;
+        &lt;article&gt;
+            &lt;h1&gt;Article Title&lt;/h1&gt;
+            &lt;p&gt;Content here...&lt;/p&gt;
+        &lt;/article&gt;
+        
+        &lt;aside&gt;
+            &lt;h3&gt;Sidebar&lt;/h3&gt;
+        &lt;/aside&gt;
+    &lt;/main&gt;
+    
+    &lt;footer&gt;
+        &lt;p&gt;&copy; 2024&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                            </div>
+                            <p class="explanation"><strong>Why Semantic HTML?</strong> Improves accessibility, SEO, and code readability. Screen readers understand structure better.</p>
+                        </div>
+
+                        <div class="concept-box">
+                            <h3>What is CSS?</h3>
+                            <p><strong>Definition:</strong> Cascading Style Sheets - Controls layout, colors, fonts, and visual design</p>
+                            <p><strong>Evolution:</strong> CSS1 → CSS2 → CSS3 (modular, still evolving)</p>
+                            <p><strong>Modern Approaches:</strong></p>
+                            <ul>
+                                <li><strong>Flexbox:</strong> 1D layouts (rows/columns)</li>
+                                <li><strong>Grid:</strong> 2D layouts (rows + columns)</li>
+                                <li><strong>CSS-in-JS:</strong> Styled-components, Emotion</li>
+                                <li><strong>Utility-First:</strong> Tailwind CSS</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🎨 Modern CSS: Flexbox & Grid</h4>
+                            <div class="code-block">
+                                <pre><code class="language-css">/* Flexbox - Perfect for navigation, sidebars */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Grid - Perfect for dashboard layouts */
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    gap: 1rem;
+}
+
+/* CSS Custom Properties (Variables) */
+:root {
+    --primary-color: #3498db;
+    --spacing-unit: 0.5rem;
+    --transition: all 0.3s ease;
+}
+
+.button {
+    background: var(--primary-color);
+    padding: calc(var(--spacing-unit) * 4);
+    transition: var(--transition);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- JavaScript Tab -->
+                <div id="frontend-javascript" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>⚡ JavaScript Essentials</h2>
+                        
+                        <div class="concept-box">
+                            <h3>JavaScript Fundamentals</h3>
+                            <p><strong>What:</strong> Programming language for interactive web applications</p>
+                            <p><strong>Execution:</strong> Single-threaded, event-loop based, asynchronous</p>
+                            <p><strong>Key Concepts:</strong></p>
+                            <ul>
+                                <li><strong>Hoisting:</strong> Variables and functions moved to top of scope</li>
+                                <li><strong>Closure:</strong> Function access to outer function's variables</li>
+                                <li><strong>Async/Await:</strong> Modern way to handle promises</li>
+                                <li><strong>Event Loop:</strong> Call stack, callback queue, microtask queue</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🔄 Async/Await vs Callbacks vs Promises</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// ❌ OLD: Callback Hell
+function fetchUserOld(userId, callback) {
+    setTimeout(() => {
+        console.log('Fetching user...');
+        const user = { id: userId, name: 'John' };
+        
+        setTimeout(() => {
+            console.log('Fetching posts...');
+            const posts = [{ id: 1, title: 'Post 1' }];
+            
+            setTimeout(() => {
+                console.log('Fetching comments...');
+                callback(null, { user, posts });
+            }, 500);
+        }, 500);
+    }, 500);
+}
+
+// ✅ MODERN: Async/Await
+async function fetchUserModern(userId) {
+    try {
+        const userResponse = await fetch(`/api/users/${userId}`);
+        const user = await userResponse.json();
+        
+        const postsResponse = await fetch(`/api/users/${userId}/posts`);
+        const posts = await postsResponse.json();
+        
+        const commentsResponse = await fetch(`/api/posts/${posts[0].id}/comments`);
+        const comments = await commentsResponse.json();
+        
+        return { user, posts, comments };
+    } catch (error) {
+        console.error('Error fetching data:', error);
+    }
+}
+
+// Usage
+const data = await fetchUserModern(1);</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🎯 DOM Manipulation & Event Handling</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// ❌ OLD: Inline event handlers
+// &lt;button onclick="handleClick()"&gt;Click me&lt;/button&gt;
+
+// ✅ MODERN: Event listeners with event delegation
+document.addEventListener('click', (event) => {
+    if (event.target.matches('[data-action="delete"]')) {
+        handleDelete(event.target.dataset.id);
+    }
+});
+
+// ✅ MODERN: Data attributes
+const element = document.querySelector('[data-user-id="123"]');
+console.log(element.dataset.userId); // 123
+
+// ✅ MODERN: Intersection Observer
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+        }
+    });
+});
+
+document.querySelectorAll('.lazy-load').forEach(el => {
+    observer.observe(el);
+});</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="interactive-playground">
+                            <h4>🎮 Try It: Interactive JavaScript Playground</h4>
+                            <div class="playground">
+                                <textarea class="playground-input" placeholder="Write JavaScript code here...">// Example: Event handling
+const button = document.getElementById('play-btn');
+button.addEventListener('click', () => {
+    console.log('Button clicked!');
+    document.getElementById('output').innerHTML = 'Button was clicked!';
+});</textarea>
+                                <button class="run-btn" onclick="runPlayground()">▶️ Run Code</button>
+                                <div id="output" class="playground-output"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frameworks Tab -->
+                <div id="frontend-frameworks" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>⚛️ Frontend Frameworks Comparison</h2>
+                        
+                        <div class="comparison-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Feature</th>
+                                        <th>React</th>
+                                        <th>Vue</th>
+                                        <th>Angular</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Learning Curve</strong></td>
+                                        <td>Moderate</td>
+                                        <td>Easy</td>
+                                        <td>Steep</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Performance</strong></td>
+                                        <td>Excellent</td>
+                                        <td>Excellent</td>
+                                        <td>Good</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Bundle Size</strong></td>
+                                        <td>~42 KB</td>
+                                        <td>~34 KB</td>
+                                        <td>~130 KB</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Company</strong></td>
+                                        <td>Meta</td>
+                                        <td>Community</td>
+                                        <td>Google</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Best For</strong></td>
+                                        <td>Large apps</td>
+                                        <td>Quick projects</td>
+                                        <td>Enterprise</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Ecosystem</strong></td>
+                                        <td>Massive</td>
+                                        <td>Growing</td>
+                                        <td>Complete</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>⚛️ React Component with Hooks</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">import React, { useState, useEffect, useContext } from 'react';
+
+// Custom Hook
+function useAPI(url) {
+    const [data, setData] = useState(null);
+    const [loading, setLoading] = useState(true);
+    const [error, setError] = useState(null);
+
+    useEffect(() => {
+        fetch(url)
+            .then(res => res.json())
+            .then(data => {
+                setData(data);
+                setLoading(false);
+            })
+            .catch(err => {
+                setError(err);
+                setLoading(false);
+            });
+    }, [url]);
+
+    return { data, loading, error };
+}
+
+// Component with Hooks
+function UserProfile({ userId }) {
+    const [count, setCount] = useState(0);
+    const { data: user, loading } = useAPI(`/api/users/${userId}`);
+
+    if (loading) return &lt;div&gt;Loading...&lt;/div&gt;;
+
+    return (
+        &lt;div&gt;
+            &lt;h1&gt;{user?.name}&lt;/h1&gt;
+            &lt;p&gt;Clicks: {count}&lt;/p&gt;
+            &lt;button onClick={() => setCount(count + 1)}&gt;
+                Increment
+            &lt;/button&gt;
+        &lt;/div&gt;
+    );
+}
+
+export default UserProfile;</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🖖 Vue 3 Composition API</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">&lt;template&gt;
+  &lt;div&gt;
+    &lt;h1&gt;{{ user.name }}&lt;/h1&gt;
+    &lt;p&gt;Clicks: {{ count }}&lt;/p&gt;
+    &lt;button @click="increment"&gt;Increment&lt;/button&gt;
+    &lt;p v-if="loading"&gt;Loading...&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/template&gt;
+
+&lt;script setup&gt;
+import { ref, reactive, onMounted } from 'vue';
+
+const count = ref(0);
+const loading = ref(true);
+const user = reactive({ name: '', email: '' });
+
+const increment = () => {
+    count.value++;
+};
+
+const fetchUser = async (userId) => {
+    const response = await fetch(`/api/users/${userId}`);
+    const data = await response.json();
+    Object.assign(user, data);
+    loading.value = false;
+};
+
+onMounted(() => {
+    fetchUser(1);
+});
+&lt;/script&gt;
+
+&lt;style scoped&gt;
+button {
+    background: var(--primary-color);
+    padding: 0.5rem 1rem;
+}
+&lt;/style&gt;</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Responsive Design Tab -->
+                <div id="frontend-responsive" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>📱 Responsive Design</h2>
+                        
+                        <div class="concept-box">
+                            <h3>Mobile-First Approach</h3>
+                            <p><strong>Definition:</strong> Design for small screens first, then scale up</p>
+                            <p><strong>Why:</strong> Reduces complexity, better performance on mobile</p>
+                            <p><strong>Breakpoints:</strong></p>
+                            <ul>
+                                <li>📱 Mobile: 0px - 640px</li>
+                                <li>📱 Tablet: 641px - 1024px</li>
+                                <li>🖥️ Desktop: 1025px+</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>📐 Responsive Grid Layout</h4>
+                            <div class="code-block">
+                                <pre><code class="language-css">/* Mobile First */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+/* Tablet and up */
+@media (min-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop and up */
+@media (min-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Modern: CSS Container Queries */
+@container (min-width: 400px) {
+    .card {
+        display: flex;
+        flex-direction: row;
+    }
+}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>⚡ Responsive Images</h4>
+                            <div class="code-block">
+                                <pre><code class="language-html">&lt;!-- Picture element for art direction --&gt;
+&lt;picture&gt;
+    &lt;source media="(min-width: 1024px)" srcset="image-large.jpg"&gt;
+    &lt;source media="(min-width: 640px)" srcset="image-medium.jpg"&gt;
+    &lt;img src="image-small.jpg" alt="Description"&gt;
+&lt;/picture&gt;
+
+&lt;!-- Responsive with srcset --&gt;
+&lt;img
+    src="image-320w.jpg"
+    srcset="image-640w.jpg 640w,
+            image-960w.jpg 960w,
+            image-1280w.jpg 1280w"
+    sizes="(max-width: 640px) 100vw,
+           (max-width: 1024px) 50vw,
+           33vw"
+    alt="Responsive image"
+&gt;</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Performance Tab -->
+                <div id="frontend-performance" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>⚡ Frontend Performance</h2>
+                        
+                        <div class="concept-box">
+                            <h3>Key Performance Metrics (Web Vitals)</h3>
+                            <ul>
+                                <li><strong>LCP (Largest Contentful Paint):</strong> Time to largest visible element (&lt;2.5s)</li>
+                                <li><strong>FID (First Input Delay):</strong> Time to respond to user input (&lt;100ms)</li>
+                                <li><strong>CLS (Cumulative Layout Shift):</strong> Visual stability (&lt;0.1)</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🚀 Performance Optimization Techniques</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// 1. Code Splitting - Load only needed code
+import React, { lazy, Suspense } from 'react';
+const HeavyComponent = lazy(() => import('./HeavyComponent'));
+
+function App() {
+    return (
+        &lt;Suspense fallback={&lt;div&gt;Loading...&lt;/div&gt;}&gt;
+            &lt;HeavyComponent /&gt;
+        &lt;/Suspense&gt;
+    );
+}
+
+// 2. Memoization - Prevent unnecessary re-renders
+const MemoComponent = React.memo(({ data }) => {
+    return &lt;div&gt;{data}&lt;/div&gt;;
+});
+
+// 3. Virtual Scrolling - Render only visible items
+import { FixedSizeList } from 'react-window';
+
+function LargeList({ items }) {
+    return (
+        &lt;FixedSizeList
+            height={600}
+            itemCount={items.length}
+            itemSize={35}
+        &gt;
+            {({ index, style }) => (
+                &lt;div style={style}&gt;
+                    Item {index}: {items[index]}
+                &lt;/div&gt;
+            )}
+        &lt;/FixedSizeList&gt;
+    );
+}
+
+// 4. Web Workers - Offload heavy computation
+const worker = new Worker('worker.js');
+worker.postMessage({ data: largeArray });
+worker.onmessage = (event) => {
+    console.log('Result:', event.data);
+};
+
+// 5. Debouncing - Reduce event firing
+function debounce(func, delay) {
+    let timeoutId;
+    return function(...args) {
+        clearTimeout(timeoutId);
+        timeoutId = setTimeout(() => func(...args), delay);
+    };
+}
+
+const handleSearch = debounce((query) => {
+    fetch(`/api/search?q=${query}`);
+}, 300);</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Backend Section -->
+            <section id="backend" class="section">
+                <div class="section-header">
+                    <h1>⚙️ Backend Development</h1>
+                    <p>Build scalable server-side applications</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="switchTab('backend', 'fundamentals')">Fundamentals</button>
+                    <button class="tab-btn" onclick="switchTab('backend', 'nodejs')">Node.js</button>
+                    <button class="tab-btn" onclick="switchTab('backend', 'patterns')">Patterns</button>
+                    <button class="tab-btn" onclick="switchTab('backend', 'middleware')">Middleware</button>
+                </div>
+
+                <!-- Backend Fundamentals Tab -->
+                <div id="backend-fundamentals" class="tab-content active">
+                    <div class="lesson-card">
+                        <h2>🔧 Backend Fundamentals</h2>
+                        
+                        <div class="concept-box">
+                            <h3>What is a Backend Server?</h3>
+                            <p><strong>Definition:</strong> Server-side application that processes requests and manages data</p>
+                            <p><strong>Responsibilities:</strong></p>
+                            <ul>
+                                <li>Handle HTTP requests from clients</li>
+                                <li>Process business logic</li>
+                                <li>Access and manage databases</li>
+                                <li>Authenticate and authorize users</li>
+                                <li>Return responses (JSON, HTML, etc.)</li>
+                            </ul>
+                        </div>
+
+                        <div class="concept-box">
+                            <h3>Backend Languages Comparison</h3>
+                            <table class="comparison-table" style="margin: 1rem 0;">
+                                <thead>
+                                    <tr>
+                                        <th>Language</th>
+                                        <th>Framework</th>
+                                        <th>Performance</th>
+                                        <th>Learning</th>
+                                        <th>Best For</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Node.js</strong></td>
+                                        <td>Express, NestJS</td>
+                                        <td>Good</td>
+                                        <td>Easy</td>
+                                        <td>Real-time apps, APIs</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Python</strong></td>
+                                        <td>Django, Flask</td>
+                                        <td>Good</td>
+                                        <td>Easy</td>
+                                        <td>Rapid development, AI/ML</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Java</strong></td>
+                                        <td>Spring, Spring Boot</td>
+                                        <td>Excellent</td>
+                                        <td>Moderate</td>
+                                        <td>Enterprise systems</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Go</strong></td>
+                                        <td>Gin, Echo</td>
+                                        <td>Excellent</td>
+                                        <td>Moderate</td>
+                                        <td>Microservices, high performance</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🌐 HTTP Request/Response Cycle</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// Modern Node.js with Express
+import express from 'express';
+import cors from 'cors';
+
+const app = express();
+
+// Middleware
+app.use(cors());
+app.use(express.json());
+
+// GET request - Retrieve data
+app.get('/api/users/:id', async (req, res) => {
+    try {
+        const userId = req.params.id;
+        const user = await User.findById(userId);
+        
+        if (!user) {
+            return res.status(404).json({ error: 'User not found' });
+        }
+        
+        res.json(user);
+    } catch (error) {
+        res.status(500).json({ error: error.message });
+    }
+});
+
+// POST request - Create data
+app.post('/api/users', async (req, res) => {
+    try {
+        const { email, name } = req.body;
+        
+        // Validation
+        if (!email || !name) {
+            return res.status(400).json({ error: 'Missing required fields' });
+        }
+        
+        const user = await User.create({ email, name });
+        res.status(201).json(user);
+    } catch (error) {
+        res.status(500).json({ error: error.message });
+    }
+});
+
+// PUT request - Update data
+app.put('/api/users/:id', async (req, res) => {
+    const user = await User.findByIdAndUpdate(
+        req.params.id,
+        req.body,
+        { new: true }
+    );
+    res.json(user);
+});
+
+// DELETE request - Remove data
+app.delete('/api/users/:id', async (req, res) => {
+    await User.findByIdAndDelete(req.params.id);
+    res.json({ message: 'User deleted' });
+});
+
+app.listen(3000, () => {
+    console.log('Server running on port 3000');
+});</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Node.js Tab -->
+                <div id="backend-nodejs" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>🚀 Node.js & Express</h2>
+                        
+                        <div class="concept-box">
+                            <h3>Node.js Architecture</h3>
+                            <p><strong>What:</strong> JavaScript runtime outside the browser (server-side)</p>
+                            <p><strong>Event Loop:</strong> Handles asynchronous operations without blocking</p>
+                            <p><strong>Module System:</strong> CommonJS (require/module.exports) or ES6 (import/export)</p>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>📦 Package Management & Installation</h4>
+                            <div class="code-block">
+                                <pre><code class="language-bash"># Initialize Node project
+npm init -y
+
+# Install dependencies
+npm install express dotenv mongoose bcrypt jsonwebtoken
+
+# Install dev dependencies
+npm install --save-dev nodemon (live reload)
+
+# Run with nodemon (auto-restart on file change)
+nodemon server.js
+
+# Install global CLI
+npm install -g @nestjs/cli</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🏗️ Server Structure & Configuration</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// server.js - Entry point
+import express from 'express';
+import dotenv from 'dotenv';
+import connectDB from './config/database.js';
+import routes from './routes/index.js';
+
+dotenv.config();
+const app = express();
+
+// Middleware
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+
+// Database connection
+connectDB();
+
+// Routes
+app.use('/api', routes);
+
+// Error handling
+app.use((error, req, res, next) => {
+    console.error(error.stack);
+    res.status(error.status || 500).json({
+        message: error.message,
+        status: error.status || 500
+    });
+});
+
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+    console.log(`Server running on port ${PORT}`);
+});</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>.env Configuration File</h4>
+                            <div class="code-block">
+                                <pre><code class="language-bash"># .env file (keep secrets safe, don't commit)
+NODE_ENV=development
+PORT=3000
+DATABASE_URL=mongodb://localhost:27017/mydb
+JWT_SECRET=your_super_secret_key_here
+API_KEY=your_api_key
+
+# Third-party services
+STRIPE_SECRET_KEY=sk_test_...
+AWS_REGION=us-east-1
+
+# Email configuration
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your-email@gmail.com
+SMTP_PASS=your-app-password</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Patterns Tab -->
+                <div id="backend-patterns" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>🏛️ Backend Design Patterns</h2>
+                        
+                        <div class="concept-box">
+                            <h3>MVC Pattern (Model-View-Controller)</h3>
+                            <ul>
+                                <li><strong>Model:</strong> Data and business logic</li>
+                                <li><strong>View:</strong> How data is presented (frontend)</li>
+                                <li><strong>Controller:</strong> Handles requests and routes</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>📁 MVC File Structure</h4>
+                            <div class="code-block">
+                                <pre><code>project/
+├── models/
+│   ├── User.js          # Data schema & validation
+│   ├── Post.js
+│   └── Comment.js
+├── controllers/
+│   ├── userController.js    # Business logic
+│   ├── postController.js
+│   └── commentController.js
+├── routes/
+│   ├── userRoutes.js    # API endpoints
+│   ├── postRoutes.js
+│   └── index.js
+├── middleware/
+│   ├── auth.js          # Authentication
+│   ├── validation.js    # Input validation
+│   └── errorHandler.js
+├── config/
+│   ├── database.js      # DB connection
+│   └── constants.js
+├── utils/
+│   ├── logger.js
+│   └── helpers.js
+└── server.js            # Entry point</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🎯 Controller Pattern</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// userController.js
+export async function getUser(req, res, next) {
+    try {
+        const user = await User.findById(req.params.id);
+        if (!user) {
+            return res.status(404).json({ error: 'User not found' });
+        }
+        res.json(user);
+    } catch (error) {
+        next(error);
+    }
+}
+
+export async function createUser(req, res, next) {
+    try {
+        // Validation happens in middleware
+        const { email, name, password } = req.body;
+        
+        // Hash password
+        const hashedPassword = await bcrypt.hash(password, 10);
+        
+        const user = await User.create({
+            email,
+            name,
+            password: hashedPassword
+        });
+        
+        res.status(201).json(user);
+    } catch (error) {
+        next(error);
+    }
+}
+
+export async function updateUser(req, res, next) {
+    try {
+        const user = await User.findByIdAndUpdate(
+            req.params.id,
+            req.body,
+            { new: true, runValidators: true }
+        );
+        res.json(user);
+    } catch (error) {
+        next(error);
+    }
+}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Middleware Tab -->
+                <div id="backend-middleware" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>⚙️ Middleware & Authentication</h2>
+                        
+                        <div class="concept-box">
+                            <h3>What is Middleware?</h3>
+                            <p><strong>Definition:</strong> Functions that process requests before they reach controllers</p>
+                            <p><strong>Order Matters:</strong> Middleware executes in the order it's defined</p>
+                            <p><strong>Middleware Chain:</strong> Request → Middleware 1 → Middleware 2 → Controller → Response</p>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🔐 Authentication Middleware & JWT</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// middleware/auth.js
+import jwt from 'jsonwebtoken';
+
+export function authenticateToken(req, res, next) {
+    // Get token from headers
+    const authHeader = req.headers['authorization'];
+    const token = authHeader && authHeader.split(' ')[1]; // "Bearer TOKEN"
+    
+    if (!token) {
+        return res.status(401).json({ error: 'No token provided' });
+    }
+    
+    try {
+        const decoded = jwt.verify(token, process.env.JWT_SECRET);
+        req.user = decoded;
+        next();
+    } catch (error) {
+        res.status(403).json({ error: 'Invalid or expired token' });
+    }
+}
+
+// Usage in routes
+app.get('/api/protected', authenticateToken, (req, res) => {
+    res.json({ userId: req.user.id });
+});
+
+// Generate token during login
+export function generateToken(userId) {
+    return jwt.sign(
+        { id: userId },
+        process.env.JWT_SECRET,
+        { expiresIn: '24h' }
+    );
+}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>✅ Validation Middleware</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// middleware/validation.js
+export function validateUserCreation(req, res, next) {
+    const { email, name, password } = req.body;
+    
+    // Check required fields
+    if (!email || !name || !password) {
+        return res.status(400).json({
+            error: 'Missing required fields'
+        });
+    }
+    
+    // Validate email format
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email)) {
+        return res.status(400).json({
+            error: 'Invalid email format'
+        });
+    }
+    
+    // Validate password strength
+    if (password.length < 8) {
+        return res.status(400).json({
+            error: 'Password must be at least 8 characters'
+        });
+    }
+    
+    next();
+}
+
+// Use middleware in routes
+app.post('/api/users', validateUserCreation, createUser);</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>📋 CORS & Security Middleware</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">import cors from 'cors';
+import helmet from 'helmet';
+import rateLimit from 'express-rate-limit';
+
+// CORS - Allow requests from specific origins
+app.use(cors({
+    origin: process.env.ALLOWED_ORIGINS?.split(','),
+    credentials: true,
+    methods: ['GET', 'POST', 'PUT', 'DELETE']
+}));
+
+// Helmet - Set security HTTP headers
+app.use(helmet());
+
+// Rate limiting - Prevent abuse
+const limiter = rateLimit({
+    windowMs: 15 * 60 * 1000, // 15 minutes
+    max: 100 // 100 requests per window
+});
+app.use('/api/', limiter);
+
+// Request logging middleware
+app.use((req, res, next) => {
+    console.log(`${new Date().toISOString()} - ${req.method} ${req.path}`);
+    next();
+});</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Databases Section -->
+            <section id="databases" class="section">
+                <div class="section-header">
+                    <h1>🗄️ Database Design & Management</h1>
+                    <p>SQL, NoSQL, and Data Architecture</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="switchTab('databases', 'fundamentals')">Fundamentals</button>
+                    <button class="tab-btn" onclick="switchTab('databases', 'sql')">SQL</button>
+                    <button class="tab-btn" onclick="switchTab('databases', 'nosql')">NoSQL</button>
+                    <button class="tab-btn" onclick="switchTab('databases', 'orm')">ORM & ODM</button>
+                </div>
+
+                <!-- Database Fundamentals Tab -->
+                <div id="databases-fundamentals" class="tab-content active">
+                    <div class="lesson-card">
+                        <h2>💾 Database Fundamentals</h2>
+                        
+                        <div class="concept-box">
+                            <h3>SQL vs NoSQL</h3>
+                            <table class="comparison-table" style="margin: 1rem 0;">
+                                <thead>
+                                    <tr>
+                                        <th>Aspect</th>
+                                        <th>SQL (Relational)</th>
+                                        <th>NoSQL (Document)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Schema</strong></td>
+                                        <td>Fixed structure</td>
+                                        <td>Flexible/Dynamic</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Scalability</strong></td>
+                                        <td>Vertical (stronger server)</td>
+                                        <td>Horizontal (more servers)</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Transactions</strong></td>
+                                        <td>ACID guaranteed</td>
+                                        <td>Eventually consistent</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Joins</strong></td>
+                                        <td>Multiple tables</td>
+                                        <td>Embedded documents</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Best For</strong></td>
+                                        <td>Complex queries, enterprise</td>
+                                        <td>Large scale, real-time</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="concept-box">
+                            <h3>ACID Properties (SQL)</h3>
+                            <ul>
+                                <li><strong>Atomicity:</strong> Transaction all-or-nothing</li>
+                                <li><strong>Consistency:</strong> Data remains valid</li>
+                                <li><strong>Isolation:</strong> Concurrent transactions don't interfere</li>
+                                <li><strong>Durability:</strong> Committed data persists</li>
+                            </ul>
+                        </div>
+
+                        <div class="concept-box">
+                            <h3>Database Index Explained</h3>
+                            <p><strong>What:</strong> Data structure that speeds up queries</p>
+                            <p><strong>Trade-off:</strong> Faster reads, slower writes, uses more storage</p>
+                            <p><strong>Use Indexes On:</strong> Columns frequently used in WHERE, JOIN, ORDER BY</p>
+                            <p><strong>Avoid On:</strong> Columns with many NULL values, low cardinality</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SQL Tab -->
+                <div id="databases-sql" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>🔍 SQL - Structured Query Language</h2>
+                        
+                        <div class="code-example">
+                            <h4>📊 Common SQL Operations</h4>
+                            <div class="code-block">
+                                <pre><code class="language-sql">-- Create table with constraints
+CREATE TABLE users (
+    id SERIAL PRIMARY KEY,
+    email VARCHAR(255) UNIQUE NOT NULL,
+    name VARCHAR(100) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    is_active BOOLEAN DEFAULT true
+);
+
+-- Create index for faster queries
+CREATE INDEX idx_users_email ON users(email);
+
+-- SELECT - Retrieve data
+SELECT id, name, email FROM users WHERE is_active = true;
+
+-- JOIN - Combine data from multiple tables
+SELECT 
+    u.name,
+    p.title,
+    COUNT(c.id) as comment_count
+FROM users u
+LEFT JOIN posts p ON u.id = p.user_id
+LEFT JOIN comments c ON p.id = c.post_id
+GROUP BY u.id, p.id
+HAVING COUNT(c.id) > 5;
+
+-- Aggregation functions
+SELECT 
+    DATE_TRUNC('month', created_at) as month,
+    COUNT(*) as total_users,
+    AVG(age) as avg_age
+FROM users
+GROUP BY DATE_TRUNC('month', created_at);
+
+-- INSERT - Add data
+INSERT INTO users (email, name) 
+VALUES ('john@example.com', 'John Doe');
+
+-- UPDATE - Modify data
+UPDATE users SET name = 'Jane Doe' WHERE id = 1;
+
+-- DELETE - Remove data
+DELETE FROM users WHERE id = 1;
+
+-- Transaction - All-or-nothing operations
+BEGIN;
+UPDATE accounts SET balance = balance - 100 WHERE id = 1;
+UPDATE accounts SET balance = balance + 100 WHERE id = 2;
+COMMIT;</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🗄️ Popular SQL Databases</h4>
+                            <div class="code-block">
+                                <pre><code>PostgreSQL:
+✅ Advanced features: JSONB, Arrays, Full-text search
+✅ Most powerful open-source SQL
+✅ Excellent for complex queries
+
+MySQL:
+✅ Simple, fast, widely available
+✅ Good for web applications
+❌ Less advanced features than PostgreSQL
+
+SQL Server:
+✅ Enterprise features
+✅ Good integration with Microsoft tools
+❌ Expensive licensing
+
+SQLite:
+✅ No setup required, file-based
+✅ Perfect for mobile, embedded systems
+❌ Not suitable for high concurrency</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NoSQL Tab -->
+                <div id="databases-nosql" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>📄 NoSQL - Document Databases</h2>
+                        
+                        <div class="code-example">
+                            <h4>🍃 MongoDB - Document Database</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// MongoDB operations with JavaScript
+const db = client.db('myapp');
+const users = db.collection('users');
+
+// Insert document
+await users.insertOne({
+    email: 'john@example.com',
+    name: 'John Doe',
+    age: 30,
+    tags: ['developer', 'backend'],
+    address: {
+        street: '123 Main St',
+        city: 'New York',
+        zip: '10001'
+    },
+    created_at: new Date()
+});
+
+// Find documents
+const user = await users.findOne({ email: 'john@example.com' });
+const allDevs = await users.find({ tags: 'developer' }).toArray();
+
+// Update document
+await users.updateOne(
+    { _id: userId },
+    { $set: { age: 31 } }
+);
+
+// Complex aggregation pipeline
+const result = await users.aggregate([
+    { $match: { age: { $gte: 25 } } },
+    { $group: { _id: '$tags', count: { $sum: 1 } } },
+    { $sort: { count: -1 } }
+]).toArray();
+
+// Delete
+await users.deleteOne({ _id: userId });</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="concept-box">
+                            <h3>MongoDB vs PostgreSQL</h3>
+                            <ul>
+                                <li><strong>Flexibility:</strong> MongoDB doesn't require schema definition</li>
+                                <li><strong>Embedding:</strong> Nest related data without JOINs</li>
+                                <li><strong>Trade-off:</strong> Data duplication, potential inconsistency</li>
+                                <li><strong>When to use MongoDB:</strong> Rapid development, unstructured data, real-time</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ORM Tab -->
+                <div id="databases-orm" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>🔧 ORM & ODM (Object Mapping)</h2>
+                        
+                        <div class="concept-box">
+                            <h3>What is ORM/ODM?</h3>
+                            <p><strong>ORM:</strong> Object-Relational Mapping (for SQL databases)</p>
+                            <p><strong>ODM:</strong> Object-Document Mapping (for NoSQL)</p>
+                            <p><strong>Benefit:</strong> Write in objects instead of SQL queries</p>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🔗 Prisma ORM - Modern & Type-Safe</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// Define schema in schema.prisma
+model User {
+    id        Int     @id @default(autoincrement())
+    email     String  @unique
+    name      String
+    posts     Post[]  // Relation
+    createdAt DateTime @default(now())
+}
+
+model Post {
+    id      Int     @id @default(autoincrement())
+    title   String
+    content String
+    author  User    @relation(fields: [authorId], references: [id])
+    authorId Int
+}
+
+// Use in application
+const user = await prisma.user.create({
+    data: {
+        email: 'john@example.com',
+        name: 'John',
+        posts: {
+            create: [
+                { title: 'Post 1', content: '...' },
+                { title: 'Post 2', content: '...' }
+            ]
+        }
+    },
+    include: { posts: true }
+});
+
+// Query with type safety
+const posts = await prisma.post.findMany({
+    where: { author: { email: 'john@example.com' } },
+    include: { author: true },
+    orderBy: { createdAt: 'desc' }
+});</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🍃 Mongoose ODM - MongoDB</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">import mongoose from 'mongoose';
+
+// Define schema
+const userSchema = new mongoose.Schema({
+    email: {
+        type: String,
+        unique: true,
+        required: true,
+        lowercase: true
+    },
+    name: {
+        type: String,
+        required: true
+    },
+    posts: [{
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'Post'
+    }],
+    createdAt: {
+        type: Date,
+        default: Date.now
+    }
+});
+
+// Add methods to schema
+userSchema.methods.getFullProfile = async function() {
+    return await this.populate('posts');
+};
+
+// Create model
+const User = mongoose.model('User', userSchema);
+
+// Use model
+const user = await User.create({
+    email: 'john@example.com',
+    name: 'John'
+});
+
+const profile = await user.getFullProfile();</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- APIs Section -->
+            <section id="apis" class="section">
+                <div class="section-header">
+                    <h1>🔗 APIs & Web Services</h1>
+                    <p>REST, GraphQL, gRPC, and WebSockets</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="switchTab('apis', 'rest')">REST</button>
+                    <button class="tab-btn" onclick="switchTab('apis', 'graphql')">GraphQL</button>
+                    <button class="tab-btn" onclick="switchTab('apis', 'websockets')">WebSockets</button>
+                    <button class="tab-btn" onclick="switchTab('apis', 'comparison')">Comparison</button>
+                </div>
+
+                <!-- REST Tab -->
+                <div id="apis-rest" class="tab-content active">
+                    <div class="lesson-card">
+                        <h2>📡 REST API - Representational State Transfer</h2>
+                        
+                        <div class="concept-box">
+                            <h3>REST Principles</h3>
+                            <ul>
+                                <li><strong>Client-Server:</strong> Separation of concerns</li>
+                                <li><strong>Stateless:</strong> Each request contains all info needed</li>
+                                <li><strong>Resource-Based:</strong> URLs represent resources (/users, /posts)</li>
+                                <li><strong>HTTP Methods:</strong> GET, POST, PUT, DELETE, PATCH</li>
+                                <li><strong>Standard Response Codes:</strong> 200, 201, 400, 401, 404, 500</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🎯 REST API Best Practices</h4>
+                            <div class="code-block">
+                                <pre><code class="language">✅ GOOD REST API Design:
+
+HTTP Methods:
+GET    /api/users          - List all users
+GET    /api/users/123      - Get user with ID 123
+POST   /api/users          - Create new user
+PUT    /api/users/123      - Replace user 123
+PATCH  /api/users/123      - Partial update user 123
+DELETE /api/users/123      - Delete user 123
+
+Resource Naming:
+/api/users              - Collection (plural)
+/api/users/123          - Specific resource (with ID)
+/api/users/123/posts    - Related resources
+/api/users/123/posts/5  - Nested resource
+
+Response Format:
+{
+    "status": "success",
+    "data": { /* resource data */ },
+    "pagination": {
+        "page": 1,
+        "limit": 20,
+        "total": 100
+    }
+}
+
+Status Codes:
+200 OK              - Request successful
+201 Created         - Resource created
+204 No Content      - Success, no content to return
+400 Bad Request     - Invalid input
+401 Unauthorized    - Authentication required
+403 Forbidden       - Access denied
+404 Not Found       - Resource doesn't exist
+500 Server Error    - Internal error
+
+Error Response:
+{
+    "status": "error",
+    "message": "User not found",
+    "code": 404,
+    "details": { }
+}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🔐 REST API with Authentication</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// Example: Complete user endpoint with auth
+app.post('/api/users/login', async (req, res) => {
+    const { email, password } = req.body;
+    
+    // Validate input
+    if (!email || !password) {
+        return res.status(400).json({
+            status: 'error',
+            message: 'Email and password required'
+        });
+    }
+    
+    // Find user
+    const user = await User.findOne({ email });
+    if (!user) {
+        return res.status(401).json({
+            status: 'error',
+            message: 'Invalid credentials'
+        });
+    }
+    
+    // Compare passwords
+    const isValid = await bcrypt.compare(password, user.password);
+    if (!isValid) {
+        return res.status(401).json({
+            status: 'error',
+            message: 'Invalid credentials'
+        });
+    }
+    
+    // Generate token
+    const token = jwt.sign(
+        { id: user._id, email: user.email },
+        process.env.JWT_SECRET,
+        { expiresIn: '24h' }
+    );
+    
+    res.json({
+        status: 'success',
+        data: {
+            user: { id: user._id, email: user.email, name: user.name },
+            token
+        }
+    });
+});
+
+// Protected endpoint
+app.get('/api/me', authenticateToken, async (req, res) => {
+    const user = await User.findById(req.user.id);
+    res.json({ status: 'success', data: user });
+});</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GraphQL Tab -->
+                <div id="apis-graphql" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>📊 GraphQL - Query Language for APIs</h2>
+                        
+                        <div class="concept-box">
+                            <h3>GraphQL vs REST</h3>
+                            <table class="comparison-table" style="margin: 1rem 0;">
+                                <thead>
+                                    <tr>
+                                        <th>Aspect</th>
+                                        <th>REST</th>
+                                        <th>GraphQL</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Data Fetching</strong></td>
+                                        <td>Fixed structure</td>
+                                        <td>Client specifies what's needed</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Over-fetching</strong></td>
+                                        <td>Common issue</td>
+                                        <td>Eliminated</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Under-fetching</strong></td>
+                                        <td>Requires multiple requests</td>
+                                        <td>Single request</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Complexity</strong></td>
+                                        <td>Simple</td>
+                                        <td>More complex</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Caching</strong></td>
+                                        <td>Built-in (HTTP)</td>
+                                        <td>Needs manual setup</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>📝 GraphQL Schema & Queries</h4>
+                            <div class="code-block">
+                                <pre><code class="language-graphql"># Define Schema
+type User {
+    id: ID!
+    name: String!
+    email: String!
+    posts: [Post!]!
+}
+
+type Post {
+    id: ID!
+    title: String!
+    content: String!
+    author: User!
+}
+
+type Query {
+    user(id: ID!): User
+    users: [User!]!
+    post(id: ID!): Post
+}
+
+type Mutation {
+    createUser(name: String!, email: String!): User!
+    createPost(title: String!, content: String!, authorId: ID!): Post!
+}
+
+# Client Query - Get only needed fields
+query {
+    user(id: 1) {
+        name
+        email
+        posts {
+            title
+        }
+    }
+}
+
+# Mutation - Create resource
+mutation {
+    createUser(name: "John", email: "john@example.com") {
+        id
+        name
+        email
+    }
+}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🚀 GraphQL Server with Apollo</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">import { ApolloServer } from 'apollo-server-express';
+import express from 'express';
+
+// Type definitions
+const typeDefs = `
+    type User {
+        id: ID!
+        name: String!
+        email: String!
+    }
+    
+    type Query {
+        user(id: ID!): User
+        users: [User!]!
+    }
+    
+    type Mutation {
+        createUser(name: String!, email: String!): User!
+    }
+`;
+
+// Resolvers - Connect to data
+const resolvers = {
+    Query: {
+        user: async (_, { id }) => {
+            return await User.findById(id);
+        },
+        users: async () => {
+            return await User.find();
+        }
+    },
+    Mutation: {
+        createUser: async (_, { name, email }) => {
+            const user = await User.create({ name, email });
+            return user;
+        }
+    }
+};
+
+const server = new ApolloServer({ typeDefs, resolvers });
+
+const app = express();
+await server.start();
+server.applyMiddleware({ app });
+
+app.listen(4000);</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WebSockets Tab -->
+                <div id="apis-websockets" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>⚡ WebSockets - Real-Time Communication</h2>
+                        
+                        <div class="concept-box">
+                            <h3>WebSocket vs HTTP</h3>
+                            <ul>
+                                <li><strong>HTTP:</strong> One-way request/response</li>
+                                <li><strong>WebSocket:</strong> Bidirectional persistent connection</li>
+                                <li><strong>Latency:</strong> WebSocket much lower</li>
+                                <li><strong>Use Cases:</strong> Chat, live updates, real-time gaming</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>💬 WebSocket Chat Application</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// Server: Socket.io
+import express from 'express';
+import { createServer } from 'http';
+import { Server } from 'socket.io';
+
+const app = express();
+const server = createServer(app);
+const io = new Server(server, {
+    cors: { origin: '*' }
+});
+
+io.on('connection', (socket) => {
+    console.log('User connected:', socket.id);
+    
+    // Join room
+    socket.on('join', (roomId) => {
+        socket.join(`room:${roomId}`);
+        io.to(`room:${roomId}`).emit('user-joined', {
+            userId: socket.id
+        });
+    });
+    
+    // Send message
+    socket.on('message', (data) => {
+        io.to(`room:${data.roomId}`).emit('new-message', {
+            from: socket.id,
+            text: data.text,
+            timestamp: new Date()
+        });
+    });
+    
+    // Typing indicator
+    socket.on('typing', (roomId) => {
+        socket.broadcast.to(`room:${roomId}`).emit('user-typing', {
+            userId: socket.id
+        });
+    });
+    
+    socket.on('disconnect', () => {
+        console.log('User disconnected');
+    });
+});
+
+server.listen(3000);
+
+// Client: Socket.io client
+&lt;script src="https://cdn.socket.io/4.5.4/socket.io.min.js"&gt;&lt;/script&gt;
+&lt;script&gt;
+const socket = io('http://localhost:3000');
+
+// Connect and join room
+socket.on('connect', () => {
+    socket.emit('join', 'room-123');
+});
+
+// Listen for messages
+socket.on('new-message', (data) => {
+    console.log('Message from', data.from, ':', data.text);
+    addMessageToUI(data);
+});
+
+// Send message
+function sendMessage(text) {
+    socket.emit('message', {
+        roomId: 'room-123',
+        text
+    });
+}
+
+// Show typing indicator
+function startTyping() {
+    socket.emit('typing', 'room-123');
+}
+&lt;/script&gt;</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comparison Tab -->
+                <div id="apis-comparison" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>📊 API Comparison & Use Cases</h2>
+                        
+                        <div class="comparison-table" style="margin: 1rem 0;">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Aspect</th>
+                                        <th>REST</th>
+                                        <th>GraphQL</th>
+                                        <th>gRPC</th>
+                                        <th>WebSocket</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Latency</strong></td>
+                                        <td>Medium</td>
+                                        <td>Medium</td>
+                                        <td>Very Low</td>
+                                        <td>Very Low</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Flexibility</strong></td>
+                                        <td>Medium</td>
+                                        <td>High</td>
+                                        <td>Low</td>
+                                        <td>High</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Setup Complexity</strong></td>
+                                        <td>Easy</td>
+                                        <td>Medium</td>
+                                        <td>Hard</td>
+                                        <td>Medium</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Browser Support</strong></td>
+                                        <td>100%</td>
+                                        <td>100%</td>
+                                        <td>0% (needs proxy)</td>
+                                        <td>98%</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Best For</strong></td>
+                                        <td>CRUD apps</td>
+                                        <td>Complex queries</td>
+                                        <td>Microservices</td>
+                                        <td>Real-time</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DevOps Section -->
+            <section id="devops" class="section">
+                <div class="section-header">
+                    <h1>📦 DevOps & Deployment</h1>
+                    <p>Docker, Kubernetes, CI/CD, Cloud Platforms</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="switchTab('devops', 'docker')">Docker</button>
+                    <button class="tab-btn" onclick="switchTab('devops', 'kubernetes')">Kubernetes</button>
+                    <button class="tab-btn" onclick="switchTab('devops', 'cicd')">CI/CD</button>
+                    <button class="tab-btn" onclick="switchTab('devops', 'deployment')">Deployment</button>
+                </div>
+
+                <!-- Docker Tab -->
+                <div id="devops-docker" class="tab-content active">
+                    <div class="lesson-card">
+                        <h2>🐳 Docker - Containerization</h2>
+                        
+                        <div class="concept-box">
+                            <h3>What is Docker?</h3>
+                            <p><strong>Definition:</strong> Containerization platform - packages apps with dependencies</p>
+                            <p><strong>Image:</strong> Template with app code, libraries, OS layer</p>
+                            <p><strong>Container:</strong> Running instance of an image (lightweight VM)</p>
+                            <p><strong>Benefit:</strong> "Works on my machine" → Works everywhere</p>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>📝 Dockerfile - Create Custom Image</h4>
+                            <div class="code-block">
+                                <pre><code class="language-dockerfile"># Multi-stage build for optimization
+FROM node:18-alpine AS builder
+WORKDIR /app
+
+# Copy dependency files
+COPY package*.json ./
+
+# Install dependencies
+RUN npm ci --only=production
+
+# Stage 2: Runtime
+FROM node:18-alpine
+WORKDIR /app
+
+# Set environment
+ENV NODE_ENV=production
+
+# Copy built app from builder
+COPY --from=builder /app/node_modules ./node_modules
+COPY . .
+
+# Expose port
+EXPOSE 3000
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=3s --start-period=5s \
+    CMD node healthcheck.js
+
+# Run application
+CMD ["node", "server.js"]</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🐳 Docker Commands</h4>
+                            <div class="code-block">
+                                <pre><code class="language-bash"># Build image from Dockerfile
+docker build -t myapp:1.0 .
+
+# Run container
+docker run -d -p 3000:3000 --name myapp-container myapp:1.0
+
+# View running containers
+docker ps
+
+# View logs
+docker logs -f myapp-container
+
+# Execute command in container
+docker exec -it myapp-container bash
+
+# Stop container
+docker stop myapp-container
+
+# Remove container
+docker rm myapp-container
+
+# Docker Compose - Run multiple containers
+docker-compose up -d
+docker-compose down</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🔗 Docker Compose - Multi-container Setup</h4>
+                            <div class="code-block">
+                                <pre><code class="language-yaml">version: '3.9'
+
+services:
+  # Node.js API
+  api:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: mongodb://mongo:27017/mydb
+      NODE_ENV: production
+    depends_on:
+      - mongo
+      - redis
+    networks:
+      - app-network
+
+  # MongoDB Database
+  mongo:
+    image: mongo:6.0
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    networks:
+      - app-network
+
+  # Redis Cache
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    networks:
+      - app-network
+
+volumes:
+  mongo-data:
+
+networks:
+  app-network:
+    driver: bridge</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kubernetes Tab -->
+                <div id="devops-kubernetes" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>☸️ Kubernetes - Orchestration</h2>
+                        
+                        <div class="concept-box">
+                            <h3>What is Kubernetes?</h3>
+                            <p><strong>Definition:</strong> Container orchestration platform - manages containerized apps at scale</p>
+                            <p><strong>Features:</strong></p>
+                            <ul>
+                                <li>Auto-scaling based on demand</li>
+                                <li>Self-healing (restart failed containers)</li>
+                                <li>Load balancing</li>
+                                <li>Rolling updates (zero downtime)</li>
+                                <li>Resource management</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>📋 Kubernetes Deployment</h4>
+                            <div class="code-block">
+                                <pre><code class="language-yaml">apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: api-deployment
+spec:
+  replicas: 3  # Run 3 instances
+  selector:
+    matchLabels:
+      app: api
+  template:
+    metadata:
+      labels:
+        app: api
+    spec:
+      containers:
+      - name: api
+        image: myregistry/myapp:1.0
+        ports:
+        - containerPort: 3000
+        env:
+        - name: DATABASE_URL
+          valueFrom:
+            secretKeyRef:
+              name: db-secret
+              key: connection-string
+        resources:
+          requests:
+            memory: "64Mi"
+            cpu: "250m"
+          limits:
+            memory: "128Mi"
+            cpu: "500m"
+        livenessProbe:
+          httpGet:
+            path: /health
+            port: 3000
+          initialDelaySeconds: 30
+          periodSeconds: 10
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: api-service
+spec:
+  selector:
+    app: api
+  type: LoadBalancer
+  ports:
+  - port: 80
+    targetPort: 3000
+
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: api-hpa
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: api-deployment
+  minReplicas: 2
+  maxReplicas: 10
+  metrics:
+  - type: Resource
+    resource:
+      name: cpu
+      target:
+        type: Utilization
+        averageUtilization: 70</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CI/CD Tab -->
+                <div id="devops-cicd" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>🔄 CI/CD - Continuous Integration & Deployment</h2>
+                        
+                        <div class="concept-box">
+                            <h3>CI/CD Pipeline Stages</h3>
+                            <p><strong>1. Continuous Integration (CI):</strong></p>
+                            <ul>
+                                <li>Code committed to repository</li>
+                                <li>Automated tests run</li>
+                                <li>Code quality checks</li>
+                                <li>Build application</li>
+                            </ul>
+                            <p><strong>2. Continuous Deployment (CD):</strong></p>
+                            <ul>
+                                <li>Deploy to staging environment</li>
+                                <li>Run integration tests</li>
+                                <li>Deploy to production</li>
+                                <li>Monitor and rollback if needed</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🔄 GitHub Actions CI/CD Pipeline</h4>
+                            <div class="code-block">
+                                <pre><code class="language-yaml"># .github/workflows/deploy.yml
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Setup Node.js
+      uses: actions/setup-node@v3
+      with:
+        node-version: '18'
+        cache: 'npm'
+    
+    - name: Install dependencies
+      run: npm ci
+    
+    - name: Run linter
+      run: npm run lint
+    
+    - name: Run tests
+      run: npm test
+    
+    - name: Run coverage
+      run: npm run coverage
+    
+    - name: Upload coverage
+      uses: codecov/codecov-action@v3
+  
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Build Docker image
+      run: |
+        docker build -t myregistry/myapp:${{ github.sha }} .
+        docker tag myregistry/myapp:${{ github.sha }} myregistry/myapp:latest
+    
+    - name: Push to registry
+      run: |
+        echo ${{ secrets.REGISTRY_PASSWORD }} | docker login -u ${{ secrets.REGISTRY_USERNAME }} --password-stdin
+        docker push myregistry/myapp:${{ github.sha }}
+        docker push myregistry/myapp:latest
+  
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    
+    steps:
+    - name: Deploy to production
+      run: |
+        kubectl set image deployment/api-deployment \
+          api=myregistry/myapp:${{ github.sha }} \
+          --kubeconfig=${{ secrets.KUBECONFIG }}
+    
+    - name: Verify deployment
+      run: kubectl rollout status deployment/api-deployment</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🧪 Testing Strategies</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// Unit Test - Test individual function
+describe('User Service', () => {
+    test('should hash password correctly', async () => {
+        const password = 'securepassword';
+        const hash = await hashPassword(password);
+        expect(await comparePassword(password, hash)).toBe(true);
+    });
+});
+
+// Integration Test - Test multiple components
+describe('User API', () => {
+    test('POST /users should create new user', async () => {
+        const response = await request(app)
+            .post('/api/users')
+            .send({ email: 'test@example.com', name: 'Test' });
+        
+        expect(response.status).toBe(201);
+        expect(response.body.email).toBe('test@example.com');
+    });
+});
+
+// E2E Test - Test full user flow
+describe('Login Flow', () => {
+    test('complete login process', async () => {
+        // 1. Sign up
+        const signupRes = await request(app)
+            .post('/api/auth/signup')
+            .send({ email: 'user@example.com', password: 'pass123' });
+        
+        // 2. Login
+        const loginRes = await request(app)
+            .post('/api/auth/login')
+            .send({ email: 'user@example.com', password: 'pass123' });
+        
+        expect(loginRes.body.token).toBeDefined();
+    });
+});</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deployment Tab -->
+                <div id="devops-deployment" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>☁️ Cloud Deployment Platforms</h2>
+                        
+                        <div class="comparison-table" style="margin: 1rem 0;">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Platform</th>
+                                        <th>Deployment</th>
+                                        <th>Pricing</th>
+                                        <th>Best For</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Vercel</strong></td>
+                                        <td>Git push auto-deploy</td>
+                                        <td>Free tier available</td>
+                                        <td>Next.js, frontend</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Heroku</strong></td>
+                                        <td>Simple git push</td>
+                                        <td>Paid (no free)</td>
+                                        <td>Quick deployment</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>AWS</strong></td>
+                                        <td>EC2, ECS, Lambda</td>
+                                        <td>Pay-as-you-go</td>
+                                        <td>Enterprise</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Google Cloud</strong></td>
+                                        <td>App Engine, Cloud Run</td>
+                                        <td>Free tier + pay</td>
+                                        <td>Large scale</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Railway</strong></td>
+                                        <td>Git push</td>
+                                        <td>Pay-as-you-go</td>
+                                        <td>Startups</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>DigitalOcean</strong></td>
+                                        <td>Docker/VPS</td>
+                                        <td>$5-30/month</td>
+                                        <td>Budget-friendly</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🚀 Vercel Deployment (Next.js)</h4>
+                            <div class="code-block">
+                                <pre><code class="language-bash"># 1. Install Vercel CLI
+npm install -g vercel
+
+# 2. Login to Vercel
+vercel login
+
+# 3. Deploy
+vercel
+
+# 4. Environment variables
+vercel env add API_URL
+vercel env add DATABASE_URL
+
+# Configure in vercel.json
+{
+  "env": {
+    "API_URL": "@api-url",
+    "DATABASE_URL": "@database-url"
+  },
+  "buildCommand": "npm run build",
+  "outputDirectory": "out"
+}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>☁️ AWS EC2 Deployment</h4>
+                            <div class="code-block">
+                                <pre><code class="language-bash"># 1. SSH into EC2 instance
+ssh -i key.pem ec2-user@your-instance-ip
+
+# 2. Install Node.js
+curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+sudo apt-get install -y nodejs
+
+# 3. Clone and setup app
+git clone your-repo
+cd your-repo
+npm install
+npm run build
+
+# 4. Start with PM2 (process manager)
+sudo npm install -g pm2
+pm2 start npm --name "myapp" -- start
+pm2 startup
+pm2 save
+
+# 5. Setup reverse proxy with Nginx
+sudo apt install nginx
+# Create /etc/nginx/sites-available/myapp
+server {
+    listen 80;
+    server_name example.com;
+    location / {
+        proxy_pass http://localhost:3000;
+    }
+}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Security Section -->
+            <section id="security" class="section">
+                <div class="section-header">
+                    <h1>🔒 Security & Authentication</h1>
+                    <p>Best practices for secure applications</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="switchTab('security', 'fundamentals')">Fundamentals</button>
+                    <button class="tab-btn" onclick="switchTab('security', 'auth')">Authentication</button>
+                    <button class="tab-btn" onclick="switchTab('security', 'encryption')">Encryption</button>
+                    <button class="tab-btn" onclick="switchTab('security', 'best-practices')">Best Practices</button>
+                </div>
+
+                <!-- Fundamentals Tab -->
+                <div id="security-fundamentals" class="tab-content active">
+                    <div class="lesson-card">
+                        <h2>🔐 Security Fundamentals</h2>
+                        
+                        <div class="concept-box">
+                            <h3>Common Security Threats</h3>
+                            <ul>
+                                <li><strong>SQL Injection:</strong> Malicious SQL in input fields</li>
+                                <li><strong>XSS (Cross-Site Scripting):</strong> Inject scripts into pages</li>
+                                <li><strong>CSRF (Cross-Site Request Forgery):</strong> Unauthorized actions</li>
+                                <li><strong>Man-in-the-Middle (MITM):</strong> Intercept unencrypted data</li>
+                                <li><strong>Weak Passwords:</strong> Easy to brute force</li>
+                                <li><strong>Data Breach:</strong> Unencrypted sensitive data</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>❌ Vulnerable Code vs ✅ Secure Code</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// ❌ VULNERABLE: SQL Injection
+const userId = req.body.id;
+const query = `SELECT * FROM users WHERE id = ${userId}`;
+// Attacker: id = "1 OR 1=1" (bypasses authentication)
+
+// ✅ SECURE: Parameterized query
+const query = 'SELECT * FROM users WHERE id = ?';
+db.execute(query, [userId]);
+
+// ❌ VULNERABLE: XSS - User input not escaped
+const userName = req.body.name;
+document.innerHTML = `&lt;h1&gt;Welcome ${userName}&lt;/h1&gt;`;
+// Attacker: name = "&lt;img src=x onerror='alert(\"hacked\")'&gt;"
+
+// ✅ SECURE: Escape HTML
+const userName = req.body.name;
+const safeHTML = escapeHTML(userName);
+document.innerHTML = `&lt;h1&gt;Welcome ${safeHTML}&lt;/h1&gt;`;
+// Or use textContent
+document.textContent = `Welcome ${userName}`;
+
+// ❌ VULNERABLE: Password stored as plain text
+const user = { name: 'John', password: 'password123' };
+await db.saveUser(user);
+
+// ✅ SECURE: Hash password
+const hashedPassword = await bcrypt.hash(password, 10);
+const user = { name: 'John', password: hashedPassword };
+await db.saveUser(user);</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Authentication Tab -->
+                <div id="security-auth" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>🔑 Authentication Methods</h2>
+                        
+                        <div class="concept-box">
+                            <h3>Authentication vs Authorization</h3>
+                            <p><strong>Authentication:</strong> Verifying who you are (login)</p>
+                            <p><strong>Authorization:</strong> What you're allowed to do (permissions)</p>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🔐 JWT (JSON Web Token)</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">import jwt from 'jsonwebtoken';
+import bcrypt from 'bcrypt';
+
+// Generate token on login
+async function login(email, password) {
+    const user = await User.findOne({ email });
+    
+    // Verify password
+    const isValid = await bcrypt.compare(password, user.password);
+    if (!isValid) throw new Error('Invalid credentials');
+    
+    // Create JWT
+    const token = jwt.sign(
+        { id: user._id, email: user.email, role: user.role },
+        process.env.JWT_SECRET,
+        { expiresIn: '24h' }
+    );
+    
+    return { token, user: { id: user._id, email: user.email } };
+}
+
+// Verify token on protected routes
+function verifyToken(req, res, next) {
+    const token = req.headers.authorization?.split(' ')[1];
+    
+    if (!token) return res.status(401).json({ error: 'No token' });
+    
+    try {
+        const decoded = jwt.verify(token, process.env.JWT_SECRET);
+        req.user = decoded;
+        next();
+    } catch (error) {
+        res.status(403).json({ error: 'Invalid token' });
+    }
+}
+
+// JWT Structure: header.payload.signature
+// Header: { "alg": "HS256", "typ": "JWT" }
+// Payload: { "id": 123, "email": "user@example.com", "iat": 1234567890, "exp": 1234571490 }
+// Signature: HMACSHA256(base64(header) + "." + base64(payload), secret)</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🔐 OAuth2 (Third-party Authentication)</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// OAuth2 with Google
+import { GoogleOAuth2Strategy } from 'passport-google-oauth20';
+import passport from 'passport';
+
+passport.use(new GoogleOAuth2Strategy({
+    clientID: process.env.GOOGLE_CLIENT_ID,
+    clientSecret: process.env.GOOGLE_CLIENT_SECRET,
+    callbackURL: '/auth/google/callback'
+}, async (accessToken, refreshToken, profile, done) => {
+    // Find or create user
+    let user = await User.findOne({ googleId: profile.id });
+    
+    if (!user) {
+        user = await User.create({
+            googleId: profile.id,
+            email: profile.emails[0].value,
+            name: profile.displayName
+        });
+    }
+    
+    return done(null, user);
+}));
+
+// Routes
+app.get('/auth/google', passport.authenticate('google', {
+    scope: ['profile', 'email']
+}));
+
+app.get('/auth/google/callback',
+    passport.authenticate('google', { failureRedirect: '/login' }),
+    (req, res) => {
+        const token = generateToken(req.user._id);
+        res.redirect(`/dashboard?token=${token}`);
+    }
+);</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>⏱️ Session-based Authentication</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">import session from 'express-session';
+import MongoStore from 'connect-mongo';
+
+// Configure sessions
+app.use(session({
+    secret: process.env.SESSION_SECRET,
+    store: new MongoStore({ url: process.env.DATABASE_URL }),
+    resave: false,
+    saveUninitialized: false,
+    cookie: {
+        secure: true,      // Only over HTTPS
+        httpOnly: true,    // Not accessible from JS
+        sameSite: 'strict' // CSRF protection
+    }
+}));
+
+// Login
+app.post('/login', async (req, res) => {
+    const user = await User.findOne({ email: req.body.email });
+    const isValid = await bcrypt.compare(req.body.password, user.password);
+    
+    if (isValid) {
+        req.session.userId = user._id;
+        res.json({ message: 'Logged in' });
+    }
+});
+
+// Check authentication
+app.get('/protected', (req, res) => {
+    if (!req.session.userId) {
+        return res.status(401).json({ error: 'Not authenticated' });
+    }
+    res.json({ message: 'Protected content' });
+});</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Encryption Tab -->
+                <div id="security-encryption" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>🔐 Encryption & HTTPS</h2>
+                        
+                        <div class="concept-box">
+                            <h3>Encryption Types</h3>
+                            <ul>
+                                <li><strong>Hashing:</strong> One-way conversion (passwords) - bcrypt, argon2</li>
+                                <li><strong>Symmetric:</strong> Same key to encrypt/decrypt - AES</li>
+                                <li><strong>Asymmetric:</strong> Different keys (public/private) - RSA</li>
+                                <li><strong>SSL/TLS:</strong> Encrypt HTTP communication</li>
+                            </ul>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🔐 Data Encryption Examples</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">import crypto from 'crypto';
+import bcrypt from 'bcrypt';
+
+// 1. Password Hashing (one-way, salted)
+async function hashPassword(password) {
+    const hashedPassword = await bcrypt.hash(password, 10);
+    return hashedPassword;
+}
+
+async function verifyPassword(password, hash) {
+    return await bcrypt.compare(password, hash);
+}
+
+// 2. Symmetric Encryption (encrypt/decrypt with same key)
+function encryptData(data, key) {
+    const iv = crypto.randomBytes(16);
+    const cipher = crypto.createCipheriv('aes-256-gcm', key, iv);
+    
+    let encrypted = cipher.update(data, 'utf8', 'hex');
+    encrypted += cipher.final('hex');
+    
+    const authTag = cipher.getAuthTag();
+    return {
+        iv: iv.toString('hex'),
+        encrypted,
+        authTag: authTag.toString('hex')
+    };
+}
+
+function decryptData(encrypted, key) {
+    const decipher = crypto.createDecipheriv(
+        'aes-256-gcm',
+        key,
+        Buffer.from(encrypted.iv, 'hex')
+    );
+    
+    decipher.setAuthTag(Buffer.from(encrypted.authTag, 'hex'));
+    
+    let decrypted = decipher.update(encrypted.encrypted, 'hex', 'utf8');
+    decrypted += decipher.final('utf8');
+    
+    return decrypted;
+}
+
+// Usage
+const key = crypto.randomBytes(32); // 256-bit key
+const sensitiveData = 'Credit card: 1234-5678-9012-3456';
+const encrypted = encryptData(sensitiveData, key);
+const decrypted = decryptData(encrypted, key);</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🔒 HTTPS & SSL Certificate</h4>
+                            <div class="code-block">
+                                <pre><code class="language-bash"># Generate self-signed certificate (for development)
+openssl req -x509 -newkey rsa:4096 -nodes -out cert.pem -keyout key.pem -days 365
+
+# Use in Node.js
+import https from 'https';
+import fs from 'fs';
+
+const options = {
+    key: fs.readFileSync('key.pem'),
+    cert: fs.readFileSync('cert.pem')
+};
+
+https.createServer(options, app).listen(443);
+
+# For production: Use Let's Encrypt (free)
+sudo apt install certbot python3-certbot-nginx
+sudo certbot certonly --nginx -d example.com
+
+# Nginx configuration
+server {
+    listen 443 ssl http2;
+    ssl_certificate /etc/letsencrypt/live/example.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/example.com/privkey.pem;
+}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Best Practices Tab -->
+                <div id="security-best-practices" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>✅ Security Best Practices</h2>
+                        
+                        <div class="concept-box">
+                            <h3>Top 10 Security Practices</h3>
+                            <ol>
+                                <li><strong>Keep Dependencies Updated:</strong> Use npm audit, dependabot</li>
+                                <li><strong>Validate All Input:</strong> Server-side validation is essential</li>
+                                <li><strong>Use HTTPS:</strong> Encrypt all traffic with SSL/TLS</li>
+                                <li><strong>Hash Passwords:</strong> Never store plain-text passwords</li>
+                                <li><strong>Implement Rate Limiting:</strong> Prevent brute-force attacks</li>
+                                <li><strong>Use CORS Properly:</strong> Allow only trusted origins</li>
+                                <li><strong>Store Secrets Safely:</strong> Use environment variables, secrets managers</li>
+                                <li><strong>Log Security Events:</strong> Monitor and audit activities</li>
+                                <li><strong>Implement MFA:</strong> Multi-Factor Authentication</li>
+                                <li><strong>Regular Security Audits:</strong> Test for vulnerabilities</li>
+                            </ol>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>🛡️ Comprehensive Security Setup</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">import express from 'express';
+import helmet from 'helmet';
+import rateLimit from 'express-rate-limit';
+import mongoSanitize from 'express-mongo-sanitize';
+import xss from 'xss-clean';
+import hpp from 'hpp';
+import cors from 'cors';
+
+const app = express();
+
+// 1. Security headers
+app.use(helmet());
+
+// 2. Prevent NoSQL injection
+app.use(mongoSanitize());
+
+// 3. Prevent XSS attacks
+app.use(xss());
+
+// 4. Prevent HTTP parameter pollution
+app.use(hpp());
+
+// 5. CORS - Allow only trusted origins
+app.use(cors({
+    origin: process.env.ALLOWED_ORIGINS?.split(','),
+    credentials: true
+}));
+
+// 6. Rate limiting - Prevent brute force
+const limiter = rateLimit({
+    windowMs: 15 * 60 * 1000,
+    max: 100
+});
+app.use('/api/', limiter);
+
+// 7. Stricter rate limiting for auth endpoints
+const authLimiter = rateLimit({
+    windowMs: 15 * 60 * 1000,
+    max: 5
+});
+app.use('/api/auth/login', authLimiter);
+
+// 8. Input validation middleware
+function validateInput(req, res, next) {
+    if (typeof req.body === 'string' && req.body.length > 10000) {
+        return res.status(400).json({ error: 'Payload too large' });
+    }
+    next();
+}
+app.use(validateInput);
+
+// 9. Logging middleware
+app.use((req, res, next) => {
+    console.log(`${new Date().toISOString()} - ${req.method} ${req.path} - IP: ${req.ip}`);
+    next();
+});
+
+export default app;</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testing Section -->
+            <section id="testing" class="section">
+                <div class="section-header">
+                    <h1>🧪 Testing & Quality Assurance</h1>
+                    <p>Unit, Integration, E2E, and Performance Testing</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="switchTab('testing', 'fundamentals')">Fundamentals</button>
+                    <button class="tab-btn" onclick="switchTab('testing', 'unit')">Unit Testing</button>
+                    <button class="tab-btn" onclick="switchTab('testing', 'integration')">Integration</button>
+                    <button class="tab-btn" onclick="switchTab('testing', 'e2e')">E2E Testing</button>
+                </div>
+
+                <!-- Fundamentals Tab -->
+                <div id="testing-fundamentals" class="tab-content active">
+                    <div class="lesson-card">
+                        <h2>🎯 Testing Fundamentals</h2>
+                        
+                        <div class="concept-box">
+                            <h3>Testing Pyramid</h3>
+                            <div class="pyramid" style="text-align: center; margin: 2rem 0;">
+                                <div style="background: #4ECDC4; padding: 1rem; margin: 0 auto 1rem; width: 60%; opacity: 0.8; border-radius: 5px;">
+                                    <strong>E2E Tests</strong> (10%) - Full user flows
+                                </div>
+                                <div style="background: #95E1D3; padding: 1rem; margin: 0 auto 1rem; width: 70%; opacity: 0.8; border-radius: 5px;">
+                                    <strong>Integration Tests</strong> (30%) - Multiple components
+                                </div>
+                                <div style="background: #A8E6CF; padding: 1rem; margin: 0 auto 1rem; width: 80%; opacity: 0.8; border-radius: 5px;">
+                                    <strong>Unit Tests</strong> (60%) - Individual functions
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="concept-box">
+                            <h3>Testing Best Practices</h3>
+                            <ul>
+                                <li><strong>AAA Pattern:</strong> Arrange, Act, Assert</li>
+                                <li><strong>Test Isolated Behavior:</strong> One test, one responsibility</li>
+                                <li><strong>Use Meaningful Names:</strong> Describe what's being tested</li>
+                                <li><strong>Don't Over-test:</strong> Focus on critical functionality</li>
+                                <li><strong>Mock External Services:</strong> Don't call real APIs</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Unit Testing Tab -->
+                <div id="testing-unit" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>⚪ Unit Testing - Jest</h2>
+                        
+                        <div class="code-example">
+                            <h4>🧪 Jest Unit Test Examples</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// sum.test.js
+describe('Math utility functions', () => {
+    test('should add two numbers correctly', () => {
+        const result = sum(2, 3);
+        expect(result).toBe(5);
+    });
+
+    test('should handle negative numbers', () => {
+        expect(sum(-1, 1)).toBe(0);
+        expect(sum(-5, -3)).toBe(-8);
+    });
+});
+
+// user.service.test.js
+import UserService from './user.service';
+
+describe('UserService', () => {
+    let service;
+
+    beforeEach(() => {
+        service = new UserService();
+    });
+
+    test('should validate email format', () => {
+        expect(service.isValidEmail('test@example.com')).toBe(true);
+        expect(service.isValidEmail('invalid')).toBe(false);
+    });
+
+    test('should hash password with bcrypt', async () => {
+        const password = 'securepass123';
+        const hash = await service.hashPassword(password);
+        expect(hash).not.toBe(password);
+        expect(await service.verifyPassword(password, hash)).toBe(true);
+    });
+
+    test('should throw on weak password', () => {
+        expect(() => {
+            service.validatePassword('123');
+        }).toThrow('Password too weak');
+    });
+});
+
+// mock.test.js - Testing with mocks
+jest.mock('./database');
+import db from './database';
+
+describe('UserRepository with mocks', () => {
+    test('should call database.findOne', async () => {
+        db.findOne.mockResolvedValue({ id: 1, name: 'John' });
+
+        const user = await db.findOne('users', { id: 1 });
+
+        expect(user.name).toBe('John');
+        expect(db.findOne).toHaveBeenCalledWith('users', { id: 1 });
+    });
+});</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="code-example">
+                            <h4>📊 Coverage Report</h4>
+                            <div class="code-block">
+                                <pre><code class="language-bash"># Run tests with coverage
+npm test -- --coverage
+
+# Generate coverage in CI
+npm test -- --coverage --coverageReporters=text-lcov | uploadToCoverageService
+
+# Set minimum coverage thresholds
+{
+  "jest": {
+    "collectCoverageFrom": ["src/**/*.js"],
+    "coverageThreshold": {
+      "global": {
+        "branches": 80,
+        "functions": 80,
+        "lines": 80,
+        "statements": 80
+      }
+    }
+  }
+}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Integration Testing Tab -->
+                <div id="testing-integration" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>🔗 Integration Testing</h2>
+                        
+                        <div class="code-example">
+                            <h4>🔗 Integration Tests with Supertest</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// api.test.js
+import request from 'supertest';
+import app from './app';
+import db from './database';
+
+describe('User API Integration Tests', () => {
+    beforeAll(async () => {
+        await db.connect();
+    });
+
+    afterAll(async () => {
+        await db.disconnect();
+    });
+
+    beforeEach(async () => {
+        await db.clearCollection('users');
+    });
+
+    test('POST /api/users creates a new user', async () => {
+        const response = await request(app)
+            .post('/api/users')
+            .send({
+                email: 'test@example.com',
+                name: 'Test User',
+                password: 'securepass123'
+            });
+
+        expect(response.status).toBe(201);
+        expect(response.body.email).toBe('test@example.com');
+        expect(response.body).toHaveProperty('id');
+    });
+
+    test('GET /api/users returns all users', async () => {
+        // Create test data
+        await db.insert('users', {
+            email: 'user1@example.com',
+            name: 'User 1'
+        });
+        await db.insert('users', {
+            email: 'user2@example.com',
+            name: 'User 2'
+        });
+
+        const response = await request(app)
+            .get('/api/users');
+
+        expect(response.status).toBe(200);
+        expect(response.body).toHaveLength(2);
+    });
+
+    test('POST /api/users fails with duplicate email', async () => {
+        const userData = {
+            email: 'duplicate@example.com',
+            name: 'User',
+            password: 'pass123'
+        };
+
+        // Create first user
+        await request(app).post('/api/users').send(userData);
+
+        // Try to create duplicate
+        const response = await request(app)
+            .post('/api/users')
+            .send(userData);
+
+        expect(response.status).toBe(400);
+        expect(response.body.message).toContain('duplicate');
+    });
+
+    test('GET /api/users/:id returns specific user', async () => {
+        const user = await db.insert('users', {
+            email: 'test@example.com',
+            name: 'Test User'
+        });
+
+        const response = await request(app)
+            .get(`/api/users/${user._id}`);
+
+        expect(response.status).toBe(200);
+        expect(response.body.email).toBe('test@example.com');
+    });
+});</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- E2E Testing Tab -->
+                <div id="testing-e2e" class="tab-content">
+                    <div class="lesson-card">
+                        <h2>🎮 E2E Testing - Cypress & Playwright</h2>
+                        
+                        <div class="code-example">
+                            <h4>🎮 Cypress E2E Test</h4>
+                            <div class="code-block">
+                                <pre><code class="language-javascript">// cypress/e2e/auth.cy.js
+describe('Authentication Flow', () => {
+    beforeEach(() => {
+        cy.visit('http://localhost:3000/login');
+    });
+
+    it('should login successfully with valid credentials', () => {
+        // Fill form
+        cy.get('input[name="email"]').type('user@example.com');
+        cy.get('input[name="password"]').type('password123');
+
+        // Submit
+        cy.get('button[type="submit"]').click();
+
+        // Verify redirect
+        cy.url().should('include', '/dashboard');
+        cy.get('h1').should('contain', 'Welcome');
+
+        // Check local storage for token
+        cy.window().then((win) => {
+            expect(win.localStorage.getItem('token')).to.exist;
+        });
+    });
+
+    it('should show error with invalid credentials', () => {
+        cy.get('input[name="email"]').type('wrong@example.com');
+        cy.get('input[name="password"]').type('wrongpass');
+        cy.get('button[type="submit"]').click();
+
+        cy.get('.error-message').should('contain', 'Invalid credentials');
+        cy.url().should('include', '/login');
+    });
+
+    it('should logout successfully', () => {
+        // Intercept API request
+        cy.intercept('GET', '/api/me', { statusCode: 200, body: { id: 1, name: 'User' } });
+
+        // Login first
+        cy.login('user@example.com', 'password123');
+
+        // Click logout
+        cy.get('button[data-test="logout"]').click();
+
+        // Verify redirected to login
+        cy.url().should('include', '/login');
+        cy.window().then((win) => {
+            expect(win.localStorage.getItem('token')).to.be.null;
+        });
+    });
+});
+
+// cypress/support/commands.js
+Cypress.Commands.add('login', (email, password) => {
+    cy.visit('/login');
+    cy.get('input[name="email"]').type(email);
+    cy.get('input[name="password"]').type(password);
+    cy.get('button[type="submit"]').click();
+    cy.url().should('include', '/dashboard');
+});</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Advanced Topics Section -->
+            <div style="padding: 2rem; background: var(--bg-secondary); border-radius: 10px; margin-top: 2rem;">
+                <h2>🚀 Advanced Topics Coming Soon</h2>
+                <p>Microservices Architecture, Serverless, GraphQL Advanced, Message Queues, Monitoring, Performance Optimization, and more...</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <p>&copy; 2024 FullStack Academy. Built with ❤️ for developers.</p>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="#home">Home</a>
+                <a href="#frontend">Frontend</a>
+                <a href="#backend">Backend</a>
+                <a href="#databases">Databases</a>
+                <a href="#apis">APIs</a>
+                <a href="#devops">DevOps</a>
+                <a href="#security">Security</a>
+                <a href="#testing">Testing</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
